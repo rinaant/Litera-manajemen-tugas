@@ -7,13 +7,13 @@
 ## Deskripsi Aplikasi
 
 **Litera** adalah aplikasi manajemen tugas full-stack berbasis web dengan fitur:
-- 🔐 JWT Authentication (Register, Login, Refresh, Logout)
-- ✅ CRUD Tugas dengan filter, search, dan prioritas
-- 📁 CRUD Proyek dengan tracking progress
-- 📅 Kalender terintegrasi (tugas & proyek muncul di tanggal due-nya)
+- JWT Authentication (Register, Login, Refresh, Logout)
+- CRUD Tugas dengan filter, search, dan prioritas
+- CRUD Proyek dengan tracking progress
+- Kalender terintegrasi (tugas & proyek muncul di tanggal due-nya)
 - ⟁ Time Manage – ranking prioritas tugas otomatis berdasarkan urgensi & deadline
-- 🌙 Dark/Light Mode
-- 📱 Responsif
+- Dark/Light Mode
+- Responsif
 
 ---
 
